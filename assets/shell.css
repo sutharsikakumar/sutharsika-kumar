@@ -1,9 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap");
 /* shell.css — shared by every page: palette, tabs, inner-page layout, footer, find popup. */
 :root {
-  --s-bg:#fcfcfa; --s-ink:#141414; --s-mute:#141414; --s-hair:#d9d9d4; --s-head:#2f6b50;  /* section headers: darker shade of the site teal */
+  --s-bg:#f3f2e6; --s-ink:#141414; --s-mute:#141414; --s-hair:#d6d5c4; --s-head:#2f6b50;  /* section headers: darker shade of the site teal */
   --s-slate:#474d64; --s-teal:#509777; --s-green:#6fb16f; --s-lime:#dad881; --s-cream:#efeeba;
-  --s-serif:"Newsreader",Georgia,"Times New Roman",serif;
-  --s-mono:"Newsreader",Georgia,"Times New Roman",serif;  /* name kept; everything is Newsreader now */
+  --s-serif:"Google Sans",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --s-mono:"Google Sans",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;  /* names kept; everything is Google Sans now */
 }
 .shell-page { margin:0; background:var(--s-bg); color:var(--s-ink); font-family:var(--s-mono); font-feature-settings:"kern" 1; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; }
 .shell-page button { font:inherit; color:inherit; background:none; border:0; padding:0; cursor:pointer; }
@@ -175,3 +176,17 @@
 
 /* no extra gap above the first section on a page (was 48px heading margin on top of the page padding) */
 .doc > :first-child { margin-top:0; }
+
+/* blog post: compact, left-aligned, same scale as the homepage */
+.post-page .site-hdr, .post-page .doc { zoom:1; margin:0; max-width:640px; padding-left:clamp(20px,4vw,48px); padding-right:clamp(20px,4vw,48px); box-sizing:content-box; }
+.post-page .site-hdr { padding-top:28px; justify-content:flex-start; }
+.post-page .site-hdr__name { font-size:16px; font-weight:500; color:var(--s-ink); }
+.post-page .site-hdr .tabs { display:none; }
+.post-page .doc { padding-top:28px; padding-bottom:64px; font-size:14px; line-height:1.6; }
+.post-page .doc.post h1 { font-size:22px; font-weight:500; color:var(--s-ink); }
+.post-page .doc .m { opacity:.6; }
+.post-page .doc.post .post-header { margin-bottom:24px; }
+.post-page .doc.post .post-body { font-size:14px; }
+.post-page .doc.post .post-body p { margin:0 0 14px; }
+.post-page .doc.post .post-body h2 { font-size:16px; margin:32px 0 10px; }
+.post-page .doc.post .post-body blockquote { margin:0 0 20px; padding-left:14px; }

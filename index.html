@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Sutharsika Kumar</title>
-  <meta name="description" content="Sutharsika Kumar — ML research on world models and reinforcement learning. About, research, projects, writing and CV.">
+  <meta name="description" content="Sutharsika Kumar — ML research on world models and reinforcement learning.">
   <link rel="canonical" href="https://sutharsikakumar.org/">
   <link rel="icon" href="/assets/favicon.png">
   <meta property="og:type" content="website">
@@ -19,46 +19,113 @@
   <meta name="twitter:image" content="https://sutharsikakumar.org/assets/world-model-fallback.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/shell.css">
   <link rel="stylesheet" href="/assets/home.css">
   <script type="module" src="/assets/shell.js"></script>
 </head>
 <body class="shell-page">
-<a class="skip" href="#main-nav">Skip to navigation</a>
-<main class="page">
-  <section class="wm" id="wm" aria-label="Interactive world-model animation">
-    <img class="poster" src="/assets/world-model-fallback.jpg" width="897" height="900" fetchpriority="high"
-         alt="A square terrain diorama in a thin box: smooth rendered land near a moving agent, dissolving into noisy particles farther away.">
-    <canvas role="img" tabindex="-1" aria-label="3D world in a box: fully rendered within an epsilon neighborhood of a moving agent, diffused into noisy particles beyond it. Drag to orbit."></canvas>
-    <svg class="ov" aria-hidden="true"><rect data-agent-box width="12" height="12" fill="none" stroke="#141414" stroke-width="1"/></svg>
-    <div class="eq" data-eq>
-      x<sub>t</sub> = √ᾱ x<sub>0</sub> + √(1−ᾱ) ε<br>
-      √(1−ᾱ) = clamp((‖x − agent‖ − ε) / Δ, 0, 1)
-      <label class="eps">ε <input data-eps type="range" min="0.14" max="0.85" step="0.01" value="0.38" aria-label="epsilon, radius of the fully rendered neighborhood"><output data-eps-out>0.38</output></label>
-    </div>
-  </section>
+<a class="skip" href="#about">Skip to content</a>
 
-  <div class="side">
-    <h1 class="name">Sutharsika Kumar</h1>
-    <div data-social></div>
-    <nav class="tabs" id="main-nav" data-nav aria-label="Sections"></nav>
-    <noscript><p style="font:14px var(--s-mono)"><a href="/about/">/About</a> <a href="/projects/">/Technical</a> <a href="/writing/">/Writing</a> <a href="/cv/">/Past Lives</a></p></noscript>
+<main class="home">
+  <div class="col col--left">
+    <h1 class="title" id="about">about me</h1>
+    <div class="links">
+      <div data-social></div>
+    </div>
+
+    <!-- Photos live in /assets/me/. object-position keeps each face in the square crop. -->
+    <div class="photos">
+      <img src="/assets/me/kid-hallway.jpg" alt="Sutharsika as a toddler, looking up at the camera" style="object-position:50% 70%" loading="lazy">
+      <img src="/assets/me/ocean-portrait.jpg" alt="Sutharsika on a cliff above the ocean, arms out" style="object-position:50% 35%" loading="lazy">
+      <img src="/assets/me/kid-slide.jpg" alt="Sutharsika as a kid, laughing at the bottom of a green tube slide" style="object-position:30% 70%" loading="lazy">
+      <img src="/assets/me/jane-and-me.jpg" alt="Sutharsika and Jane smiling at dinner" style="object-position:50% 40%" loading="lazy">
+    </div>
+
+    <section class="wm" id="wm" tabindex="0" aria-label="Interactive world-model animation" aria-describedby="wm-info">
+      <img class="poster" src="/assets/world-model-fallback.jpg" width="897" height="900" fetchpriority="high"
+           alt="A square terrain diorama in a thin box: smooth rendered land near a moving agent, dissolving into noisy particles farther away.">
+      <canvas role="img" tabindex="-1" aria-label="3D world in a box: fully rendered within an epsilon neighborhood of a moving agent, diffused into noisy particles beyond it. Drag to orbit."></canvas>
+      <svg class="ov" aria-hidden="true"><rect data-agent-box width="12" height="12" fill="none" stroke="#141414" stroke-width="1"/></svg>
+      <div class="eq" data-eq>
+        x<sub>t</sub> = √ᾱ x<sub>0</sub> + √(1−ᾱ) ε<br>
+        √(1−ᾱ) = clamp((‖x − agent‖ − ε) / Δ, 0, 1)
+        <label class="eps">ε <input data-eps type="range" min="0.14" max="0.85" step="0.01" value="0.38" aria-label="epsilon, radius of the fully rendered neighborhood"><output data-eps-out>0.38</output></label>
+      </div>
+      <div class="info" id="wm-info" role="tooltip">
+        <!-- EDIT: say what inspired this in your own words -->
+        <strong>Inspired by diffusion world models.</strong>
+        A world model only has to render what the agent is near. Within ε of the agent (the square) the terrain is fully denoised; farther out it stays as forward-diffusion noise. Drag to orbit, slide ε to grow the rendered region.
+      </div>
+    </section>
   </div>
 
+  <div class="col col--right">
+    <h2>currently</h2>
+    <p>Applied Math &amp; CS at <strong>UNC Chapel Hill</strong> ’28 (expected summa cum laude), minor in PPE.</p>
+    <p>Reinforcement learning for atomic layer etching in an autonomous robotic lab, advised by Dr. Haozhe Wang at Duke. I like pre-training systems, and RL for applied scientific processes. Long term, I want to work at a startup transforming the frontier of AI, specifically how we process data and use it to train models.</p>
+    <ul>
+      <li>President, Traders at Carolina</li>
+      <li>Mentor, Girls Who Code</li>
+      <li>Executive Board, UNC Quantum Computing</li>
+      <li>Member, TechX</li>
+    </ul>
+    <p>Otherwise: drawing, dancing (13+ years), reading with my sister (we are huge Rick Riordan fans), new cafés. Orange in my coffee is always a yes.</p>
+
+    <hr>
+
+    <h2 id="previously">previously</h2>
+    <p class="role">ML Engineer Intern @ <a href="https://infragrid.ai/" target="_blank" rel="noopener noreferrer"><strong>Infragrid</strong></a> <span class="m">(a16z Speedrun) · SF · Summer 2026</span></p>
+    <p class="role">Quant Research Intern @ <a href="https://www.northrockllc.com/" target="_blank" rel="noopener noreferrer"><strong>North Rock Capital</strong></a> <span class="m">· NYC · Winter 2025</span></p>
+    <p class="role">ML Engineer Intern @ <a href="https://gridclarity.com/" target="_blank" rel="noopener noreferrer"><strong>GridClarity</strong></a> <span class="m">· Richmond · Summer 2025</span></p>
+    <p class="role">Research with <a href="https://deepmind.google/" target="_blank" rel="noopener noreferrer"><strong>Google DeepMind</strong></a> researchers</p>
+    <ul>
+      <li>ATOMIC: zero-shot autonomous microscopy for 2D materials.</li>
+    </ul>
+    <p class="role">Student @ <strong>NC School of Science and Mathematics</strong> <span class="m">(Durham)</span></p>
+    <ul>
+      <li>One of six in Research in Physics, with $1,000 in funding, advised by Dr. Jonathan Bennett.</li>
+      <li>Science Communicator; Co-President, ML Club; Breakfast Physics.</li>
+      <li>3rd, NCSEF Grand Award · 1st, NCSAS · 4th, NC Envirothon.</li>
+    </ul>
+
+    <hr>
+
+    <h2 id="papers">papers</h2>
+    <p class="paper"><a href="https://drive.google.com/file/d/1c2-NYRVCpJ5dJ17QDVtHeBafu-DMlI34/view?usp=sharing" target="_blank" rel="noopener noreferrer">a case study of LLM-assisted Raman spectral analysis and Elo-based benchmarking for 2D materials</a><br>
+      <span class="m">First author · under review, 2025 · <a href="https://github.com/sutharsikakumar/raman-arena" target="_blank" rel="noopener noreferrer">code</a></span></p>
+    <p class="paper"><a href="https://pubs.acs.org/doi/abs/10.1021/acsnano.5c09057" target="_blank" rel="noopener noreferrer">zero-shot autonomous microscopy for scalable and intelligent characterization of 2D materials</a><br>
+      <span class="m">ACS Nano, 2025 · <a href="https://arxiv.org/abs/2504.10281" target="_blank" rel="noopener noreferrer">arXiv</a></span></p>
+    <p class="paper"><a href="https://arxiv.org/abs/2501.07760" target="_blank" rel="noopener noreferrer">band structure modeling of perovskite materials with Quantum ESPRESSO for multijunction photovoltaic cell optimization</a><br>
+      <span class="m">Sole author · arXiv, 2025</span></p>
+
+    <h2 id="writing">writing</h2>
+    <p class="paper"><a href="/blogs/writing/the-fear-of-trying-and-the-act-of-doing/">the fear of trying and the act of doing</a> <span class="m">· July 2026</span></p>
+
+    <h2 id="favorite-books">favorite books</h2>
+    <ul>
+      <li><em>The Ride of a Lifetime</em> <span class="m">· Bob Iger</span></li>
+      <li><em>Irrational Exuberance</em> <span class="m">· Robert J. Shiller</span></li>
+      <li><em>Bringing Down the House</em> <span class="m">· Ben Mezrich</span></li>
+      <li><em>Americanah</em> <span class="m">· Chimamanda Ngozi Adichie</span></li>
+    </ul>
+
+    <h2 id="want-to-read">want to read</h2>
+    <ul>
+      <li><em>The Three-Body Problem</em> <span class="m">· Cixin Liu</span></li>
+      <li><em>The Brothers Karamazov</em> <span class="m">· Fyodor Dostoevsky</span></li>
+      <li><em>Just Giving: Why Philanthropy Is Failing Democracy and How It Can Do Better</em> <span class="m">· Rob Reich</span></li>
+    </ul>
+  </div>
 </main>
 
 <script type="module">
   // The poster is visible immediately; the scene builds in yielding chunks and fades in over it.
-  const start = async () => {
-    const root = document.getElementById('wm');
-    try {
-      const { mountWorldModel } = await import('/assets/world-model.js');
-      const dispose = await mountWorldModel(root);          // null → WebGL unavailable → poster stays
-      if (dispose) addEventListener('pagehide', dispose, { once: true }); else root.classList.add('no-gl');
-    } catch (e) { root.classList.add('no-gl'); /* scene failed to build: show the static poster */ }
-  };
-  start();   // begin building immediately (it yields between chunks); waiting for load + idle left the poster frozen for seconds
+  const root = document.getElementById('wm');
+  try {
+    const { mountWorldModel } = await import('/assets/world-model.js?v=3');
+    const dispose = await mountWorldModel(root);          // null → WebGL unavailable → poster stays
+    if (dispose) addEventListener('pagehide', dispose, { once: true }); else root.classList.add('no-gl');
+  } catch (e) { root.classList.add('no-gl'); }
 </script>
 </body>
 </html>

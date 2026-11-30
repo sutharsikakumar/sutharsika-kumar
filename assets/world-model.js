@@ -15,7 +15,10 @@ export async function mountWorldModel(root) {
   // ---------------------------------------------------------------- palette
   const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255);
   const SLATE = hex('#474d64'), TEAL = hex('#509777'), GREEN = hex('#6fb16f'), LIME = hex('#dad881'),
-        CREAM = hex('#efeeba'), INK = hex('#141414'), BG = hex('#fcfcfa');
+        CREAM = hex('#efeeba'), INK = hex('#141414');
+  // background follows the page's --s-bg so the canvas never shows as a box
+  const pageBg = getComputedStyle(document.documentElement).getPropertyValue('--s-bg').trim();
+  const BG = hex(/^#[0-9a-f]{6}$/i.test(pageBg) ? pageBg : '#f3f2e6');
   const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
   const ramp = t => {                                   // elevation → palette
     const S = [TEAL, GREEN, LIME, CREAM], x = Math.min(.999, Math.max(0, t)) * (S.length - 1), i = Math.floor(x);

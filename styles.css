@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap");
 /* ================================================================== *
  * Sutharsika Kumar — personal archive
  * A single shared stylesheet for a static, multi-page site.
@@ -86,9 +87,9 @@
   --score-note:    #4b6ea8;
 
   /* Typography */
-  --font-pixel: "Newsreader", Georgia, serif;
-  --font-mono:  "Newsreader", Georgia, serif;
-  --font-sans:  "Newsreader", Georgia, serif;
+  --font-pixel: "Google Sans", system-ui, sans-serif;
+  --font-mono:  "Google Sans", system-ui, sans-serif;
+  --font-sans:  "Google Sans", system-ui, sans-serif;
 
   --fs-hero:   clamp(1.35rem, 3.4vw, 1.9rem);
   --fs-title:  clamp(1.15rem, 2.5vw, 1.5rem);
