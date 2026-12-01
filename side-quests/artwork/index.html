@@ -1,133 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Artwork — Sutharsika Kumar</title>
-  <meta name="description" content="A small gallery of colored-pencil drawings." />
-  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
-  <link rel="stylesheet" href="../../styles.css" />
-  <script src="../../assets/site.js" defer></script>
-  <script src="../../assets/gallery.js" defer></script>
-  <link rel="stylesheet" href="/assets/shell.css" />
+  <meta name="description" content="A small gallery of colored-pencil drawings.">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/shell.css">
+  <link rel="stylesheet" href="/assets/home.css">
+  <link rel="stylesheet" href="/assets/misc.css">
   <script type="module" src="/assets/shell.js"></script>
+  <script src="/assets/misc.js" defer></script>
 </head>
-<body data-crow-page="art">
-  <main class="page page--wide">
+<body class="shell-page">
+<main class="home" id="content">
+  <h1 class="title">artwork</h1>
 
-    <header class="site-header">
-      <a class="btn btn--home" href="/">Home</a>
-    </header>
-
-    <h1 class="page-title">Artwork</h1>
-    <p class="page-lede">I primarily work with colored pencils, but also acrylic paintings from time to time. I find that a lot of the time I start a piece and never get to finishing, hopefully I have some exciting drops soon enough!</p>
-
-    <div class="gallery">
-      <button class="art" type="button"
-        data-full="images/bird.png"
-        data-title="Indian Roller" data-medium="Colored pencil on mixed media paper" data-year=""
-        data-desc="Was inspired to draw this after a flash of blue passed me while I was spending some time at my grandmother's house in Tamil Nadu, India.">
-        <figure>
-          <span class="art__frame"><img src="images/bird.png" alt="Colored-pencil drawing of an Indian Roller bird" width="1848" height="1276" loading="lazy" decoding="async" /></span>
-          <figcaption>
-            <span class="art__caption-title">Indian Roller</span>
-            <span class="art__caption-meta">Colored pencil on mixed media paper</span>
-          </figcaption>
-        </figure>
-      </button>
-
-      <button class="art" type="button"
-        data-full="images/collage.png"
-        data-title="Secret Garden" data-medium="Colored pencil on mixed media paper" data-year=""
-        data-desc="Entered this into a Charlotte, NC regional art competition and won 2nd place.">
-        <figure>
-          <span class="art__frame"><img src="images/collage.png" alt="Colored-pencil collage titled Secret Garden" width="1740" height="1278" loading="lazy" decoding="async" /></span>
-          <figcaption>
-            <span class="art__caption-title">Secret Garden</span>
-            <span class="art__caption-meta">Colored pencil on mixed media paper</span>
-          </figcaption>
-        </figure>
-      </button>
-
-      <button class="art" type="button"
-        data-full="images/dancer.png"
-        data-title="Harinie Jeevitha" data-medium="Colored pencil on mixed media paper" data-year=""
-        data-desc="Have always adored her work, drew this while I was working towards my arangetram.">
-        <figure>
-          <span class="art__frame"><img src="images/dancer.png" alt="Colored-pencil drawing of dancer Harinie Jeevitha" width="1156" height="1392" loading="lazy" decoding="async" /></span>
-          <figcaption>
-            <span class="art__caption-title">Harinie Jeevitha</span>
-            <span class="art__caption-meta">Colored pencil on mixed media paper</span>
-          </figcaption>
-        </figure>
-      </button>
-
-      <button class="art" type="button"
-        data-full="images/reflection.png"
-        data-title="Reflection on Life" data-medium="Colored pencil on black drawing paper" data-year=""
-        data-desc="Scholastic Art Award submission, Honorable Mention.">
-        <figure>
-          <span class="art__frame"><img src="images/reflection.png" alt="Colored-pencil drawing titled Reflection on Life" width="1920" height="1430" loading="lazy" decoding="async" /></span>
-          <figcaption>
-            <span class="art__caption-title">Reflection on Life</span>
-            <span class="art__caption-meta">Colored pencil on black drawing paper</span>
-          </figcaption>
-        </figure>
-      </button>
-
-      <button class="art" type="button"
-        data-full="images/temple.png"
-        data-title="Temple" data-medium="Acrylic on Canvas" data-year=""
-        data-desc="Work in progress.">
-        <figure>
-          <span class="art__frame"><img src="images/temple.png" alt="Acrylic painting of a temple" width="1920" height="1430" loading="lazy" decoding="async" /></span>
-          <figcaption>
-            <span class="art__caption-title">Temple</span>
-            <span class="art__caption-meta">Acrylic on Canvas</span>
-          </figcaption>
-        </figure>
-      </button>
-
-      <button class="art" type="button"
-        data-full="images/horse.jpg"
-        data-title="Bridled" data-medium="Colored pencil on mixed media paper" data-year=""
-        data-desc="A portrait of a horse in a decorated leather bridle. Most of the time went into the tack — all the little buckles and studs — and into keeping the mane dark without losing the strands in it.">
-        <figure>
-          <span class="art__frame"><img src="images/horse.jpg" alt="Colored-pencil drawing of a horse wearing a decorated bridle" width="1354" height="1760" loading="lazy" decoding="async" /></span>
-          <figcaption>
-            <span class="art__caption-title">Bridled</span>
-            <span class="art__caption-meta">Colored pencil on mixed media paper</span>
-          </figcaption>
-        </figure>
-      </button>
-
-      <button class="art" type="button"
-        data-full="images/rapunzel.JPEG"
-        data-title="Rapunzel" data-medium="Colored pencil on sketchbook paper" data-year=""
-        data-desc="One of my earlier sketchbook pieces — Rapunzel and Pascal from Tangled. Layering all that blonde hair is what first got me hooked on colored pencils.">
-        <figure>
-          <span class="art__frame"><img src="images/rapunzel.JPEG" alt="Colored-pencil drawing of Rapunzel with Pascal on her shoulder" width="2372" height="2096" loading="lazy" decoding="async" /></span>
-          <figcaption>
-            <span class="art__caption-title">Rapunzel</span>
-            <span class="art__caption-meta">Colored pencil on sketchbook paper</span>
-          </figcaption>
-        </figure>
-      </button>
-
-      <button class="art" type="button"
-        data-full="images/dua.jpg"
-        data-title="Dua Lipa" data-medium="Colored pencil on mixed media paper" data-year=""
-        data-desc="A portrait of the singer Dua Lipa. The layered chains and the tiny studs on the straps took far longer than the face did.">
-        <figure>
-          <span class="art__frame"><img src="images/dua.jpg" alt="Colored-pencil portrait of singer Dua Lipa wearing layered chain necklaces" width="2448" height="2126" loading="lazy" decoding="async" /></span>
-          <figcaption>
-            <span class="art__caption-title">Dua Lipa</span>
-            <span class="art__caption-meta">Colored pencil on mixed media paper</span>
-          </figcaption>
-        </figure>
-      </button>
+  <!-- One piece per row. --w sets the size. Hover (or tap) shows the details box. -->
+  <div class="pieces">
+    <div class="piece" tabindex="0" style="--w:240px;">
+      <img src="images/bird.png" alt="Colored-pencil drawing of an Indian Roller bird" width="1848" height="1276" loading="lazy" decoding="async">
+      <div class="info" role="tooltip"><strong>Indian Roller</strong><span class="m">Colored pencil on mixed media paper</span>Was inspired to draw this after a flash of blue passed me while I was spending some time at my grandmother's house in Tamil Nadu, India.</div>
     </div>
 
-  </main>
+    <div class="piece" tabindex="0" style="--w:240px;">
+      <img src="images/collage.png" alt="Colored-pencil collage titled Secret Garden" width="1740" height="1278" loading="lazy" decoding="async">
+      <div class="info" role="tooltip"><strong>Secret Garden</strong><span class="m">Colored pencil on mixed media paper</span>Entered this into a Charlotte, NC regional art competition and won 2nd place.</div>
+    </div>
+
+    <div class="piece" tabindex="0" style="--w:200px;">
+      <img src="images/dancer.png" alt="Colored-pencil drawing of dancer Harinie Jeevitha" width="1156" height="1392" loading="lazy" decoding="async">
+      <div class="info" role="tooltip"><strong>Harinie Jeevitha</strong><span class="m">Colored pencil on mixed media paper</span>Have always adored her work, drew this while I was working towards my arangetram.</div>
+    </div>
+
+    <div class="piece" tabindex="0" style="--w:240px;">
+      <img src="images/reflection.png" alt="Colored-pencil drawing titled Reflection on Life" width="1920" height="1430" loading="lazy" decoding="async">
+      <div class="info" role="tooltip"><strong>Reflection on Life</strong><span class="m">Colored pencil on black drawing paper</span>Scholastic Art Award submission, Honorable Mention.</div>
+    </div>
+
+    <div class="piece" tabindex="0" style="--w:240px;">
+      <img src="images/temple.png" alt="Acrylic painting of a temple" width="1920" height="1430" loading="lazy" decoding="async">
+      <div class="info" role="tooltip"><strong>Temple</strong><span class="m">Acrylic on Canvas</span>Work in progress.</div>
+    </div>
+
+    <div class="piece" tabindex="0" style="--w:190px;">
+      <img src="images/horse.jpg" alt="Colored-pencil drawing of a horse wearing a decorated bridle" width="1354" height="1760" loading="lazy" decoding="async">
+      <div class="info" role="tooltip"><strong>Bridled</strong><span class="m">Colored pencil on mixed media paper</span>A portrait of a horse in a decorated leather bridle. Most of the time went into the tack — all the little buckles and studs — and into keeping the mane dark without losing the strands in it.</div>
+    </div>
+
+    <div class="piece" tabindex="0" style="--w:230px;">
+      <img src="images/rapunzel.JPEG" alt="Colored-pencil drawing of Rapunzel with Pascal on her shoulder" width="2372" height="2096" loading="lazy" decoding="async">
+      <div class="info" role="tooltip"><strong>Rapunzel</strong><span class="m">Colored pencil on sketchbook paper</span>One of my earlier sketchbook pieces — Rapunzel and Pascal from Tangled. Layering all that blonde hair is what first got me hooked on colored pencils.</div>
+    </div>
+
+    <div class="piece" tabindex="0" style="--w:230px;">
+      <img src="images/dua.jpg" alt="Colored-pencil portrait of singer Dua Lipa wearing layered chain necklaces" width="2448" height="2126" loading="lazy" decoding="async">
+      <div class="info" role="tooltip"><strong>Dua Lipa</strong><span class="m">Colored pencil on mixed media paper</span>A portrait of the singer Dua Lipa. The layered chains and the tiny studs on the straps took far longer than the face did.</div>
+    </div>
+  </div>
+</main>
 </body>
 </html>

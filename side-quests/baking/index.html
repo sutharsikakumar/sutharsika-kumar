@@ -4,54 +4,35 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Baking — Sutharsika Kumar</title>
-  <meta name="description" content="A few cakes, suspended mid-air.">
+  <meta name="description" content="A few cakes I have baked.">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="stylesheet" href="/assets/shell.css">
   <link rel="stylesheet" href="/assets/home.css">
   <link rel="stylesheet" href="/assets/misc.css">
   <script type="module" src="/assets/shell.js"></script>
+  <script src="/assets/misc.js" defer></script>
 </head>
-<body class="shell-page misc-page">
-<header data-site-header></header>
-
+<body class="shell-page">
 <main class="home" id="content">
   <h1 class="title">i like baking</h1>
-  <p>A few cakes I have baked over the years. I prefer to avoid artificial flavoring and colors so a lot of the colors come from beet-reductions or strawberry reductions. Looking to experiment with different flavors.</p>
 
-  <!-- Each sticker: --x/--y position, --w width, --r tilt, --dur/--delay float timing. Hover or tap for details. -->
-  <div class="stickers">
-    <div class="sticker" style="--x:0%; --y:10px; --w:46%; --r:-5deg; --dur:7.5s; --delay:0s;">
-      <button type="button" aria-describedby="cake-strawberry">
-        <img src="images/strawberry.png" alt="Strawberry chocolate-drip cake with fresh strawberries over whipped cream" loading="lazy">
-      </button>
-      <span class="pop" id="cake-strawberry" role="tooltip"><strong>Strawberries &amp; Cream</strong>Chocolate ganache drip with fresh strawberries over whipped cream.</span>
+  <!-- One cake per row. --w sets the size, --dur/--delay the float timing. Hover (or tap) shows the details box. -->
+  <div class="pieces">
+    <div class="piece piece--sticker" tabindex="0" style="--w:190px; --dur:7.5s; --delay:0s;">
+      <img src="images/strawberry.png" alt="Strawberry chocolate-drip cake with fresh strawberries over whipped cream" loading="lazy">
+      <div class="info" role="tooltip"><strong>Strawberries &amp; Cream</strong>Chocolate ganache drip with fresh strawberries over whipped cream.</div>
     </div>
 
-    <div class="sticker" style="--x:54%; --y:60px; --w:38%; --r:6deg; --dur:6s; --delay:-2s;">
-      <button type="button" aria-describedby="cake-pink">
-        <img src="images/pink-drip.png" alt="Pink buttercream cake with a dark chocolate drip and chocolate shards" loading="lazy">
-      </button>
-      <span class="pop" id="cake-pink" role="tooltip"><strong>Pink Drip</strong>Pink buttercream with a dark chocolate drip and chocolate shards.</span>
+    <div class="piece piece--sticker" tabindex="0" style="--w:170px; --dur:6s; --delay:-2s;">
+      <img src="images/pink-drip.png" alt="Pink buttercream cake with a dark chocolate drip and chocolate shards" loading="lazy">
+      <div class="info" role="tooltip"><strong>Pink Drip</strong>Pink buttercream with a dark chocolate drip and chocolate shards.</div>
     </div>
 
-    <div class="sticker" style="--x:22%; --y:290px; --w:40%; --r:-2deg; --dur:8.5s; --delay:-4s;">
-      <button type="button" aria-describedby="cake-tiramisu">
-        <img src="images/tiramisu.png" alt="Tiramisu cake with whipped-cream rosettes dusted with cocoa" loading="lazy">
-      </button>
-      <span class="pop" id="cake-tiramisu" role="tooltip"><strong>Tiramisu</strong>Whipped cream rosettes dusted with cocoa.</span>
+    <div class="piece piece--sticker" tabindex="0" style="--w:180px; --dur:8.5s; --delay:-4s;">
+      <img src="images/tiramisu.png" alt="Tiramisu cake with whipped-cream rosettes dusted with cocoa" loading="lazy">
+      <div class="info" role="tooltip"><strong>Tiramisu</strong>Whipped cream rosettes dusted with cocoa.</div>
     </div>
   </div>
 </main>
-
-<script>
-  // Tap/click toggles a cake's pop-up (hover already shows it on desktop); click elsewhere or Esc closes.
-  const stickers = document.querySelectorAll('.sticker');
-  const closeAll = except => stickers.forEach(s => s !== except && s.classList.remove('is-open'));
-  stickers.forEach(s => s.querySelector('button').addEventListener('click', e => {
-    e.stopPropagation(); closeAll(s); s.classList.toggle('is-open');
-  }));
-  document.addEventListener('click', () => closeAll());
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAll(); });
-</script>
 </body>
 </html>
