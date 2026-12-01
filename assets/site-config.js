@@ -18,6 +18,7 @@ export const PAGES = [
   { label: 'Home',     path: '/',          description: 'World-model animation' },
   { label: 'Artwork',     path: '/side-quests/artwork/',     description: 'Side quests: drawings' },
   { label: 'Baking',      path: '/side-quests/baking/',      description: 'Side quests: baking' },
+  { label: 'Lifetime List', path: '/side-quests/lifetime/', description: 'Random things I want to accomplish' },
   { label: 'Photography', path: '/side-quests/photography/', description: 'Side quests: photos' },
 ];
 

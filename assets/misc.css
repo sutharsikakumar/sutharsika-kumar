@@ -1,0 +1,36 @@
+/* misc.css — "miscellaneous" pages (baking, lifetime list). Same column as the homepage (home.css). */
+.misc-page .site-hdr { zoom:1; margin:0; max-width:640px; padding:20px clamp(20px,4vw,48px) 0; justify-content:flex-start; box-sizing:content-box; }
+.misc-page .site-hdr__name { font-size:14px; font-weight:500; color:var(--s-ink); text-transform:lowercase; }
+.misc-page .site-hdr .tabs { display:none; }
+.misc-page .home { padding-top:18px; }
+.home ol { margin:0 0 2px; padding-left:1.4em; }
+.home ol li { padding:2px 0; }
+.home ol li::marker { color:#8a8a84; }
+.home #miscellaneous { margin-top:14px; }
+
+/* floating cake stickers */
+.stickers { position:relative; height:540px; margin-top:18px; }
+.sticker { position:absolute; left:var(--x); top:var(--y); width:var(--w); rotate:var(--r);
+           animation:float var(--dur,7s) ease-in-out var(--delay,0s) infinite; }
+.sticker > button { display:block; width:100%; }
+.sticker img { display:block; width:100%; height:auto;
+               filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff)
+                      drop-shadow(0 8px 12px rgba(0,0,0,.14));
+               transition:transform .25s ease; }
+.sticker > button:hover img, .sticker > button:focus-visible img, .sticker.is-open img { transform:scale(1.04) rotate(-2deg); }
+.sticker:hover, .sticker:focus-within, .sticker.is-open { z-index:2; animation-play-state:paused; }
+@keyframes float { 0%,100% { translate:0 0; } 50% { translate:0 -7px; } }
+
+/* pop-up card with the cake details */
+.sticker .pop { position:absolute; left:50%; top:calc(100% + 6px); width:max-content; max-width:220px; rotate:calc(var(--r) * -1);
+                padding:9px 11px; font-size:12px; line-height:1.45; text-align:left; color:var(--s-ink);
+                background:rgba(243,242,230,.97); border:1px solid var(--s-hair);
+                pointer-events:none; opacity:0; transform:translate(-50%,-4px); transition:opacity .18s ease, transform .18s ease; }
+.sticker .pop strong { display:block; font-weight:600; margin-bottom:2px; }
+.sticker:hover .pop, .sticker:focus-within .pop, .sticker.is-open .pop { opacity:1; transform:translate(-50%,0); }
+
+@media (max-width:640px) {
+  .stickers { height:auto; display:flex; flex-direction:column; align-items:center; gap:72px; padding-bottom:60px; }
+  .sticker { position:relative; left:auto; top:auto; width:min(72vw,260px); }
+}
+@media (prefers-reduced-motion:reduce) { .sticker { animation:none; } .sticker img, .sticker .pop { transition:none; } }
